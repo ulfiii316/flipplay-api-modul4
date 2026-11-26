@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/users/2/collection/1"
+method: DELETE
+headers:
+  Accept: application/json
+  Content-Type: application/json
+order: 4000

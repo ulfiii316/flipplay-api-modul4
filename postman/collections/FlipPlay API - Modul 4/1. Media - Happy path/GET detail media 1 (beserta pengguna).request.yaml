@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/media/1"
+method: GET
+headers:
+  Accept: application/json
+  Content-Type: application/json
+order: 4000

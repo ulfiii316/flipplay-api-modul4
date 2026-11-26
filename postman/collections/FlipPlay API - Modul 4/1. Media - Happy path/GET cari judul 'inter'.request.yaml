@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/media?search=inter"
+method: GET
+headers:
+  Accept: application/json
+  Content-Type: application/json
+queryParams:
+  search: inter
+order: 2000

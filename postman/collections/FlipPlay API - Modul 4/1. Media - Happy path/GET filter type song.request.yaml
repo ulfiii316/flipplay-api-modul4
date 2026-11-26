@@ -1,0 +1,9 @@
+$kind: http-request
+url: "{{base_url}}/media?type=song"
+method: GET
+headers:
+  Accept: application/json
+  Content-Type: application/json
+queryParams:
+  type: song
+order: 3000

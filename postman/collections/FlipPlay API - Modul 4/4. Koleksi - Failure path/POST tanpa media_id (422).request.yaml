@@ -1,0 +1,10 @@
+$kind: http-request
+url: "{{base_url}}/users/1/collection"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: text
+  content: "{}"
+order: 3000

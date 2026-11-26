@@ -1,0 +1,7 @@
+$kind: http-request
+url: "{{base_url}}/users/1/collection"
+method: GET
+headers:
+  Accept: application/json
+  Content-Type: application/json
+order: 3000

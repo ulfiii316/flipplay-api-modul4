@@ -1,0 +1,18 @@
+$kind: http-request
+url: "{{base_url}}/media"
+method: POST
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "title": "",
+      "type": "movie",
+      "genre": "Thriller",
+      "year": 2019,
+      "creator": "Bong Joon-ho",
+      "duration_seconds": 7920
+    }
+order: 1000

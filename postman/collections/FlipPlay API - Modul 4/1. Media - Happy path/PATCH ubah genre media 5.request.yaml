@@ -1,0 +1,13 @@
+$kind: http-request
+url: "{{base_url}}/media/5"
+method: PATCH
+headers:
+  Accept: application/json
+  Content-Type: application/json
+body:
+  type: text
+  content: |-
+    {
+      "genre": "Drama"
+    }
+order: 6000
